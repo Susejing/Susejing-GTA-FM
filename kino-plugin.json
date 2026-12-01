@@ -1,31 +1,39 @@
 {
   "id": "susejing-gta-fm",
   "name": "GTA FM",
-  "version": "1.0.0",
-  "apiVersion": 20,
+  "version": "1.1.0",
+  "apiVersion": 8,
   "entry": "plugin.js",
-  "description": "Radios de la saga GTA: elige juego y emisora y abre GTA FM / GTA Music para escuchar. Catálogo III/VC/SA/IV vía GTATunes.",
-  "descriptionEn": "GTA saga radios: pick a game and station and open GTA FM / GTA Music to listen. III/VC/SA/IV catalog via GTATunes.",
+  "description": "Radios de la saga GTA como música nativa de Kino: emisoras por juego, pistas y reproductor de audio. Catálogo GTATunes (III/VC/SA/IV) y lista GTA V.",
+  "descriptionEn": "GTA saga radios as native Kino music: stations by game, tracks and audio player. GTATunes catalog (III/VC/SA/IV) and GTA V list.",
   "author": "Susejing",
   "homepage": "https://github.com/Susejing/Susejing-GTA-FM",
   "hosts": [
     "gtatunes.net",
-    "www.gtafm.com",
-    "gtafm.com",
-    "gtamusic.fun",
-    "www.gtamusic.fun",
-    "audio.gtamusic.fun",
-    "gtav-radio.vercel.app"
+    "www.gtatunes.net"
   ],
-  "capabilities": ["screen"],
-  "categories": ["music", "utilities"],
-  "visualBrowser": true,
-  "screen": {
+  "capabilities": [
+    "search",
+    "home",
+    "browse",
+    "episodes",
+    "resolve"
+  ],
+  "categories": [
+    "music",
+    "radio"
+  ],
+  "color": "#E8D5A3",
+  "icon": "icon.png",
+  "section": {
     "label": "GTA FM",
-    "labelEn": "GTA FM",
-    "icon": "radio",
-    "menuOpens": "screen",
-    "opensFrom": ["menu"]
+    "labelEn": "GTA FM"
   },
-  "icon": "icon.png"
+  "theme": {
+    "accent": "#E8D5A3",
+    "onAccent": "#1A1408",
+    "background": "#0A0A0A",
+    "surface": "#161616",
+    "highlight": "#F5E6B8"
+  }
 }
