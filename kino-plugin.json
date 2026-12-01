@@ -1,0 +1,31 @@
+{
+  "id": "susejing-gta-fm",
+  "name": "GTA FM",
+  "version": "1.0.0",
+  "apiVersion": 20,
+  "entry": "plugin.js",
+  "description": "Radios de la saga GTA: elige juego y emisora y abre GTA FM / GTA Music para escuchar. Catálogo III/VC/SA/IV vía GTATunes.",
+  "descriptionEn": "GTA saga radios: pick a game and station and open GTA FM / GTA Music to listen. III/VC/SA/IV catalog via GTATunes.",
+  "author": "Susejing",
+  "homepage": "https://github.com/Susejing/Susejing-GTA-FM",
+  "hosts": [
+    "gtatunes.net",
+    "www.gtafm.com",
+    "gtafm.com",
+    "gtamusic.fun",
+    "www.gtamusic.fun",
+    "audio.gtamusic.fun",
+    "gtav-radio.vercel.app"
+  ],
+  "capabilities": ["screen"],
+  "categories": ["music", "utilities"],
+  "visualBrowser": true,
+  "screen": {
+    "label": "GTA FM",
+    "labelEn": "GTA FM",
+    "icon": "radio",
+    "menuOpens": "screen",
+    "opensFrom": ["menu"]
+  },
+  "icon": "icon.png"
+}
