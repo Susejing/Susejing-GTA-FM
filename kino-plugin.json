@@ -1,7 +1,7 @@
 {
   "id": "susejing-gta-fm",
   "name": "GTA FM",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "apiVersion": 8,
   "entry": "plugin.js",
   "description": "Radios de la saga GTA como música nativa de Kino: emisoras por juego, pistas y reproductor de audio. Catálogo GTATunes (III/VC/SA/IV) y lista GTA V.",
@@ -19,7 +19,10 @@
     "episodes",
     "resolve"
   ],
-  "categories": ["music", "radio"],
+  "categories": [
+    "music",
+    "radio"
+  ],
   "color": "#E8D5A3",
   "icon": "icon.png",
   "section": {
@@ -32,5 +35,9 @@
     "background": "#0A0A0A",
     "surface": "#161616",
     "highlight": "#F5E6B8"
+  },
+  "signature": {
+    "authorKey": "be399eb52081ebfee672d8dc768ee2ddb3c141a0fd55f8238c8c2290add57e7a",
+    "value": "666f6650c0dc2de3a37936312f809d53112cb3b691355b2b65ed9669b58e01b1e83e0a7b51c25b75368d55e9d8b83900a95ca5c79c4157000afef2b959245c04"
   }
 }

@@ -1,4 +1,3 @@
-// Susejing GTA FM v1.1.1
 // Radios de la saga GTA como musica nativa de Kino (apiVersion 8).
 // Ids sin dos puntos (Kino los descarta). Catalogo GTATunes + lista GTA V.
 
